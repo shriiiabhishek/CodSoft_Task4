@@ -9,7 +9,7 @@ The main objective of this project is to build a Machine Learning model that aut
 - **Spam:** Unwanted or suspicious messages.
 - **Ham:** Normal and legitimate messages.
 
-The project uses Natural Language Processing (NLP) techniques and Machine Learning classification algorithms to identify spam messages.
+The project uses Natural Language Processing techniques and Machine Learning classification algorithms to identify spam messages.
 
 ## Technologies Used
 
